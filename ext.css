@@ -1,0 +1,14 @@
+body{
+   background-color: light blue;
+   font-family:arial;
+}
+.menu-section{
+    background-color:lightgreen;
+    padding:100px;
+    width:100%;
+}
+.list-section{
+    background-color:lightyellow;
+    padding:50px;
+    width:50%;
+}
